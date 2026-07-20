@@ -1,4 +1,5 @@
 Telecom Customer Churn Analysis & Prediction
+
 Project Overview
 
 This project is an end-to-end data analytics and machine learning solution that analyzes telecom customer data to identify churn patterns and predict customers who are likely to leave the company. The project combines SQL Server for data preparation, Power BI for interactive dashboards, and Python with a Random Forest model for churn prediction.
@@ -30,4 +31,4 @@ Business Impact
 
 The project helps telecom companies understand why customers leave, identify high-risk customers, and make informed business decisions to improve customer retention and reduce revenue loss.
 
-This README looks professional and is suitable for recruiters reviewing your GitHub portfolio.
+
